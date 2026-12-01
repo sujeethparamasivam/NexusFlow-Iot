@@ -20,9 +20,9 @@ services:
       - key: JWT_SECRET
         generateValue: true
 
-  - type: static
+  - type: web
     name: nexusflow-client
-    plan: free
+    runtime: static
     branch: main
     rootDir: client
     buildCommand: npm ci && npm run build
