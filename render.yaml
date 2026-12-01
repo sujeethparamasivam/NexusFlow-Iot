@@ -29,7 +29,7 @@ services:
     staticPublishPath: ./dist
     envVars:
       - key: VITE_API_URL
-        value: https://nexusflow-api.onrender.com/api
+        value: https://nexusflow-api-2me0.onrender.com/api
     routes:
       - type: rewrite
         source: /*
